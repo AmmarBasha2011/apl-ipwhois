@@ -1,0 +1,20 @@
+{
+  "name": "ipwhois",
+  "package": "ipwhois",
+  "version": "1.0.0",
+  "title": "مكتبة ipwhois — مكتبة ipwhois للغة APL للغة APL",
+  "description": "مكتبة ipwhois للغة APL. كلمات عربية للغة APL تلف حزمة ipwhois.",
+  "entry": "ipwhois_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipwhois"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipwhois"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipwhois"
+}
