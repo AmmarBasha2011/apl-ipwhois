@@ -3,7 +3,7 @@
  "package": "ipwhois",
  "version": "1.0.0",
  "title": "مكتبة ipwhois للغة APL",
- "description": "مكتبة ipwhois للغة APL. كلمات عربية للغة APL تلف حزمة ipwhois.",
+ "description": "جلب بيانات whois للعناوين بأسماء عربية: أصول الأنظمة المستقلة وتحليل حقولها.",
  "entry": "ipwhois_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
